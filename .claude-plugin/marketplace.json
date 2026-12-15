@@ -1,0 +1,14 @@
+{
+  "name": "mealkitmatch",
+  "description": "MealKitMatch: Match meal kits to diets.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "mealkitmatch",
+      "source": "./",
+      "description": "Match meal kits to diets: match kits, plan week, quote week, compare kit tiers, suggest swaps, delivery schedule."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "mealkitmatch",
+  "version": "1.0.0",
+  "description": "Match meal kits to diets: match kits, plan week, quote week, compare kit tiers, suggest swaps, delivery schedule.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://meal-kit-match.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/mealkitmatch-plugin",
+  "license": "MIT",
+  "keywords": [
+    "compare",
+    "delivery",
+    "kits",
+    "match",
+    "plan",
+    "quote",
+    "schedule",
+    "suggest",
+    "swaps",
+    "tiers",
+    "week",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "MealKitMatch",
+  "documentationUrl": "https://meal-kit-match.magicteams.ai/",
+  "supportUrl": "https://meal-kit-match.magicteams.ai/support",
+  "privacyPolicyUrl": "https://meal-kit-match.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://meal-kit-match.magicteams.ai/terms"
+}

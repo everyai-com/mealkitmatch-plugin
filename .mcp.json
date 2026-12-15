@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mealkitmatch": {
+      "type": "http",
+      "url": "https://meal-kit-match.magicteams.ai/mcp"
+    }
+  }
+}
