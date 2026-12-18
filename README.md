@@ -4,14 +4,8 @@ Match meal kits to diets. A Claude plugin by Magicteams AI that connects the Mea
 
 Tools: Match kits, Plan week, Quote week, Compare kit tiers, Suggest swaps, Delivery schedule.
 
-- Website: https://meal-kit-match.magicteams.ai/
-- Privacy: https://meal-kit-match.magicteams.ai/privacy
-- Terms: https://meal-kit-match.magicteams.ai/terms
-- Support: https://meal-kit-match.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/mealkitmatch-plugin
-/plugin install mealkitmatch@mealkitmatch
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
